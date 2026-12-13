@@ -110,6 +110,12 @@
   tensions du fil des hadrons : la température de Hagedorn de la thermodynamique des
   hadrons sur le réseau, 323 ± 3 MeV, soit √σ = 467 ± 4 MeV par la relation de la corde,
   du côté du réseau (455 ± 8) et loin des spectres (424 ± 2,5)
+- 13 décembre, énoncé de l'auteur : « 10 dimension => position, vitesse et accel pour xyz ca
+  fait 9 et la 10e est la cadence(le temps) ». R144 : le compte est exact (dix grandeurs du
+  mouvement d'un point en relativité ; dix symétries de l'espace-temps, avec l'orientation à
+  la place de l'accélération) ; ce n'est pas le dix de la corde : la chaleur des solides
+  compte position et vitesse, pas l'accélération (3R et non 4,5R), une accélération libre
+  n'a pas d'énergie bornée, et la corde demande dix directions indépendantes
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

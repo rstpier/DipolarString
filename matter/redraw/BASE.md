@@ -3945,3 +3945,56 @@ plus basse que deux calculs indépendants ? ». Aucun nombre de la CD n'y entre.
 borne générale qui rend les trajectoires de Regge au plus linéaires en masse (arXiv:2612.07430). Limites : arXiv
 seulement, par expressions exactes dans les résumés ; une annonce hors d'arXiv échappe à la veille ; les 323 ± 3 MeV
 sont repris d'un article, sans que son ajustement soit refait.
+
+**Énoncé de l'auteur (13 décembre 2026) : les dix dimensions comme position, vitesse, accélération et cadence.** Après
+la mise à jour, l'auteur constate : « On n'a plus d'options dans le fond pour faire de cette corde un élément, un super
+élément universel comme brique universelle. » Réponse donnée : trois portes sont fermées pour une brique propre à la CD
+(un élément de taille finie, une corde universelle à quatre dimensions, un nombre propre) ; la corde comme brique
+universelle existe, c'est la théorie des cordes à dix dimensions, qui ne prédit rien de mesurable aujourd'hui. Il
+demande alors : « Alors si nous reprenons la theoriendes cordes et la poursuivrons en tentant d'y découvrir quelque
+chose de mesurable ? » Réponse donnée : dans la théorie à dix dimensions les chances sont à peu près nulles ; la seule
+corde qui se mesure est celle des hadrons, le chemin B. Il énonce ensuite : « 10 dimension => position, vitesse et
+accel pour xyz ca fait 9 et la 10e est la cadence(le temps) ». C'est le pendant mécanique de son énoncé du
+21 novembre, « 3 massiques, 3 stockage capacitif, 3 stockage inductif, 1 temps » (R121) : la charge d'un condensateur
+joue la position, le courant la vitesse, la tension aux bornes d'une bobine l'accélération.
+
+**R144 — « Position, vitesse et accélération pour x, y, z, ça fait 9, et la dixième est la cadence ».** Script
+`matter/rebuild/ds_kinematic_ten.py`, 4/4. Pris au mot : les neuf dimensions d'espace de la corde seraient la position,
+la vitesse et l'accélération d'un point sur trois axes.
+*A. Le compte.* **Il est exact, et il existe deux fois en physique.** Un point qui bouge a un instant, une position,
+une vitesse et une accélération : 1 + 3 + 3 + 3 = 10 grandeurs. En relativité l'événement a 4 composantes, la
+quadrivitesse 4 liées par u·u = −1, la quadriaccélération 4 liées par a·u = 0 : 4 + 3 + 3 = 10 composantes
+indépendantes, contraintes vérifiées à 10⁻¹⁵ sur un mouvement d'essai. Le même 1 + 3 + 3 + 3 est le nombre de symétries
+de l'espace et du temps : décaler l'instant, décaler la position, changer la vitesse, tourner ; dix paramètres pour le
+groupe de Galilée comme pour celui de Poincaré, et dix grandeurs conservées. Là, le quatrième trio est l'orientation,
+pas l'accélération.
+*B. Vitesse et accélération ne sont pas des directions libres.* Une grandeur libre dont l'énergie est un carré reçoit
+kT/2 à l'équilibre. Un atome dans un solide a 3 positions et 3 vitesses : chaleur molaire 3R = 24,94 J/(mol·K) ; avec 3
+accélérations de plus, 37,42. Mesuré : cuivre 24,44, aluminium 24,20, fer 25,10, argent 25,35, or 25,42, plomb 26,65,
+soit 7 % au plus de 3R et 29 % au moins sous 4,5R. Un atome de gaz n'a que 3 vitesses : 3R/2 = 12,47 ; argon 12,48. Même
+règle dans un circuit : la charge du condensateur et le courant de la bobine reçoivent chacun kT/2, rien d'autre.
+**La position et la vitesse comptent, l'accélération ne compte pas** : elle se déduit des deux autres par la force. Et
+la position et la vitesse d'un même axe font un seul degré de liberté (R121).
+*C. Une accélération libre.* Si l'accélération est une donnée de plus, l'équation du mouvement monte au quatrième
+ordre. Dans l'exemple le plus simple, à deux fréquences, l'énergie conservée vaut −0,945 sur un mode et +2,731 sur
+l'autre : signes opposés pour toute paire de fréquences, l'un des modes rend de l'énergie sans fond (Ostrogradski,
+1850). Cas réel le plus proche : le freinage de rayonnement de l'électron, du troisième ordre, dont l'accélération
+s'emballe comme exp(t/τ), τ = 6,27·10⁻²⁴ s.
+*D. Ce que la corde exige.* Dix directions interchangeables : 45 rotations et changements de vitesse qui les mélangent ;
+la position, la vitesse et l'accélération d'un point n'en ont que 10, celles de l'espace-temps ordinaire. Dix directions
+indépendantes, chacune avec ses vibrations : la vitesse et l'accélération d'une coordonnée de la corde sont ses
+dérivées et n'ajoutent aucune vibration ; avec x, y, z et le temps seuls, le premier niveau a la masse au carré +3/8 au
+lieu de 0, c'est l'incohérence à quatre dimensions de R127 et R132, inchangée. Des dimensions cachées repliées et
+minuscules : la vitesse et l'accélération s'observent, et six directions étendues de plus feraient une gravité en 1/r⁸
+(R129).
+*E. Où le compte est vrai.* Comme liste des grandeurs du mouvement d'un point ; comme liste des symétries de l'espace
+et du temps, avec l'orientation à la place de l'accélération ; dans un circuit, où charge, courant et tension de bobine
+sont position, vitesse et accélération, ce que R121 a déjà réduit ; et en théorie des cordes pour la paire position et
+partenaire de type impulsion, qui est l'échange L, C du dictionnaire, la dualité T (R127) : elle double les mêmes
+dimensions, elle n'en ajoute pas, et l'accélération n'y a pas de place.
+**Verdict : IDENTITÉ pour le compte, 1 + 3 + 3 + 3 = 10 grandeurs du mouvement d'un point, exact en relativité, et
+nombre de symétries de l'espace-temps. EXCLU comme lecture des dix dimensions de la corde : position et vitesse d'un axe
+font un seul degré de liberté, l'accélération se déduit des deux par la force, ce que la chaleur des solides mesure
+(3R et non 4,5R), et la corde demande dix directions indépendantes et interchangeables là où il y en a quatre.**
+Limites : les chaleurs molaires sont citées de mémoire, à vérifier à la source ; l'argument de la chaleur vaut pour la
+matière ordinaire et illustre le compte des grandeurs libres, il ne dit rien d'une échelle où la corde se verrait.

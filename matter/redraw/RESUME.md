@@ -1,7 +1,7 @@
-# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R143)
+# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R144)
 
 Tout ce qui suit est calculé par des scripts (`matter/scripts/`, `matter/redraw/`), chacun avec
-des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R143).
+des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R144).
 Verdicts : **dérivé** (sort des règles de la base sans nombre réglé), **conditionnel** (dépend
 d'une lecture non tranchée), **coïncidence** (nombre juste, sans mécanisme), **exclu**.
 
@@ -386,8 +386,16 @@ température de Hagedorn tirée de la thermodynamique des hadrons sur le réseau
 arXiv:2603.28668, version du 10 décembre), donne par la relation de la corde à quatre dimensions √σ = 467 ± 4 MeV. Deux
 calculs sur réseau, de deux grandeurs différentes, donnent donc 455 ± 8 et 467 ± 4 MeV, et les masses mesurées
 424 ± 2,5 MeV : l'écart n'est pas propre au potentiel statique. Aucun nombre de la CD n'y entre.
-L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet ; R142 est un bilan et
-R143 une revue de publications.
+Énoncé de l'auteur (13 décembre 2026) : « 10 dimension => position, vitesse et accel pour xyz ca fait 9 et la 10e est
+la cadence(le temps) ». R144 : le compte est exact et c'est un vrai nombre de la physique à quatre dimensions, dix
+grandeurs pour le mouvement d'un point (4 + 3 + 3 composantes indépendantes en relativité), et dix symétries de
+l'espace-temps avec l'orientation à la place de l'accélération. Ce n'est pas le dix de la corde : position et vitesse
+d'un axe font un seul degré de liberté, l'accélération se déduit des deux par la force, ce que la chaleur des solides
+mesure (3R = 24,9 J/(mol·K), et non 4,5R = 37,4) ; une accélération libre donne une énergie sans fond (Ostrogradski) ;
+la corde demande dix directions indépendantes et interchangeables (45 transformations contre 10) et, avec quatre
+coordonnées seulement, garde son incohérence de R127. C'est le pendant mécanique de l'énoncé du 21 novembre (R121).
+L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet ; R142 est un bilan,
+R143 une revue de publications, R144 l'examen d'un énoncé sur les dix dimensions.
 
 Passe de cohérence (R71–R75) : cinq points examinés, trois fermés, un devenu une décision, un ouvert.
 
@@ -493,11 +501,11 @@ Ce qui reste vraiment :
 
 ## 7. Fichiers
 
-- `matter/redraw/BASE.md` : les énoncés R1–R143 et leurs conséquences calculées, avec trois bilans
+- `matter/redraw/BASE.md` : les énoncés R1–R144 et leurs conséquences calculées, avec trois bilans
   (R20, R31, R49) et la passe de cohérence R71–R75.
 - `matter/redraw/*.py` : 118 scripts (tous PASS, sauf `ring_form_factor.py`, 4/5 : l'échec du critère de R100 est le résultat), un par étape ; `matter/scripts/` : la phase
   précédente (holonomie, Faddeev, impédance du proton, topologie) ; `matter/rebuild/` : la reconstruction de
-  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R143, vingt scripts).
+  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R144, vingt et un scripts).
 - `matter/OPEN_PROBLEMS.md`, `matter/CONSTRAINTS.md` : l'état des problèmes ouverts et des
   contraintes.
 - `matter/redraw/HADRONS.md` : le secteur hadronique consolidé (R109) : entrées, règles, chaîne,

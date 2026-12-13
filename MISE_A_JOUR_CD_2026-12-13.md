@@ -108,6 +108,7 @@ Ce qui suit est la somme des décisions de l'auteur du 22 novembre et des choix 
 | Le filament est une chaîne de dipôles | Ce sont les « bits de corde » de 1977 (R131) | Avec des maillons de taille finie (R131) |
 | Un front qui change l'impédance arrête une onde | Sur une ligne électrique simulée : c'est un horizon, et la loi de Hawking en sort (R140). Le même effet est mesuré dans l'eau et dans des atomes froids | Cela ne dit rien du vide. Dans le calcul le front est imposé de l'extérieur : il n'est pas montré que le courant le crée (R140, R141) |
 | Tout à partir d'un filament | C'est le programme de la théorie des cordes | |
+| Dix dimensions : position, vitesse et accélération sur trois axes, plus le temps (énoncé du 13 décembre) | Comme compte des grandeurs du mouvement d'un point, dix en relativité ; et comme nombre de symétries de l'espace-temps, avec l'orientation à la place de l'accélération (R144) | Comme dimensions de la corde : la chaleur des solides compte position et vitesse, pas l'accélération, et la corde demande dix directions indépendantes (R144) |
 
 ## 4. Ce que le travail a produit
 

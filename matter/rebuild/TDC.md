@@ -436,6 +436,24 @@ de la corde à quatre dimensions, T_H = √(3σ/2π). Les mêmes auteurs notent 
 les masses mesurées de l'autre (424 ± 2,5 MeV) : l'écart n'est pas propre au potentiel statique. Réserves : l'erreur
 de 3 MeV est celle d'un ajustement ; la relation est celle d'une corde libre. La CD n'y apporte toujours aucun nombre.
 
+## 15. Position, vitesse, accélération et cadence (énoncé du 13 décembre, R144)
+
+L'auteur : « 10 dimension => position, vitesse et accel pour xyz ca fait 9 et la 10e est la cadence(le temps) ». C'est
+le pendant mécanique du découpage du §7 : capacitif pour la position, inductif pour la vitesse, massique pour
+l'accélération. Audit : `ds_kinematic_ten.py`, 4/4.
+
+| Question | Réponse calculée | Statut |
+|---|---|---|
+| Le compte est-il juste ? | Oui : instant, position, vitesse, accélération, 1 + 3 + 3 + 3 = 10 ; en relativité 4 + 3 + 3 composantes indépendantes | Identité |
+| Existe-t-il ailleurs ? | C'est le nombre de symétries de l'espace-temps, avec l'orientation à la place de l'accélération : dix grandeurs conservées | Identité |
+| Vitesse et accélération sont-elles des directions libres ? | Non. La chaleur des solides compte 3 positions et 3 vitesses par atome, 3R = 24,9 J/(mol·K), et non 4,5R = 37,4 | Exclu, mesuré |
+| Et si l'accélération était libre ? | L'équation monte au quatrième ordre et l'énergie n'a plus de fond (Ostrogradski) | Exclu |
+| Est-ce le dix de la corde ? | Non : la corde demande dix directions indépendantes et interchangeables, 45 transformations contre 10 ; avec quatre coordonnées le premier niveau garde la masse au carré +3/8 | Exclu |
+| Que reste-t-il côté cordes ? | La paire position et partenaire de type impulsion, c'est la dualité T du §3 : elle double les mêmes dimensions, sans en ajouter | Déjà au dictionnaire |
+
+**Verdict.** Le compte de l'auteur est un vrai nombre de la physique à quatre dimensions. Ce n'est pas celui de la
+corde, dont les dix dimensions sont dix directions indépendantes.
+
 *Références.* Vérifiées par recherche (titre, revue) : L. E. Ibáñez, F. Marchesano et R. Rabadán, JHEP 11 (2001) 002,
 hep-th/0105155 ; J. G. Lee et al., Phys. Rev. Lett. 124, 101101 (2020) ; CMS, arXiv:1911.03947, paru dans JHEP
 en 2020 (la valeur de la borne sur les résonances de cordes, 7,9 TeV de mémoire, n'a pas pu être confirmée).

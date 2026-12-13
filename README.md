@@ -57,7 +57,10 @@ releases.
 > consolidated in one page and the scripts of the record that need no external library were re-run, all without
 > failure (R142). A literature watch over 21 November – 13 December (R143) moves none of the criteria and adds a third
 > witness to that gap: the Hagedorn temperature from lattice hadron thermodynamics, 323 ± 3 MeV, corresponds to
-> 467 ± 4 MeV through the four-dimensional string relation, on the lattice side. No new claim is made. See
+> 467 ± 4 MeV through the four-dimensional string relation, on the lattice side. The same day the author proposed
+> reading the ten dimensions as the position, velocity and acceleration of a point on three axes plus time (R144): the
+> count is exact for the kinematics of a point and for the symmetries of spacetime, but it is not the ten of the
+> string. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---

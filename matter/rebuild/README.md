@@ -11,6 +11,10 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision de l'auteur, 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `ds_kinematic_ten.py` — R144 : énoncé de l'auteur du 13 décembre, les dix dimensions comme position, vitesse et
+  accélération sur trois axes plus le temps. Le compte est exact (dix grandeurs du mouvement d'un point, dix symétries
+  de l'espace-temps) ; ce n'est pas le dix de la corde : la chaleur des solides compte position et vitesse, pas
+  l'accélération, et la corde demande dix directions indépendantes et interchangeables.
 - `veille_13dec2026.py` — R143 : revue des publications du 21 novembre au 13 décembre 2026, par 53 recherches datées
   dans les résumés d'arXiv. Aucun critère ne bouge ; un troisième témoin pour l'écart des deux tensions, la température
   de Hagedorn de la thermodynamique des hadrons (323 ± 3 MeV, soit √σ = 467 ± 4 MeV), du côté du réseau.
