@@ -1,0 +1,141 @@
+# La CD, mise à jour du 13 décembre 2026
+
+**Pour R. St-Pierre.** Demande de l'auteur, le 13 décembre 2026 : « Peux tu faire une mise a jour de la CD en fonction
+des nouveau savoir ? » Cette page redit ce que la CD affirme aujourd'hui, après l'erratum du 21 novembre, le changement
+de direction du 22 novembre et les calculs R127 à R141. Elle n'ajoute aucun énoncé : elle rassemble ce que le dossier a
+établi, avec le numéro du calcul à chaque ligne. Elle est rédigée par le collaborateur IA du projet ; les choix sont
+ceux de l'auteur. Contrôle : R142, `matter/rebuild/ds_update_2026_12.py`.
+
+## En clair
+
+**Ce que la CD disait.** Le vide est un tissu de petites lignes électriques accordées. La lumière, la gravité et les
+particules en sortent.
+
+**Ce qu'on a appris.** Trois mesures ferment cette image.
+
+- Un tissu a une maille. La lumière de très haute énergie la sentirait et changerait de vitesse. On ne voit rien : la
+  maille devrait être un million de milliards de fois plus fine que prévu.
+- Un tissu a un repère où il est au repos. La gravité autour d'une masse qui bouge le trahirait. Les pulsars ne
+  montrent rien, à deux cent mille fois près.
+- L'électron ne peut pas être un anneau étendu. Les mesures le voient comme un point.
+
+**Ce qui reste de l'idée.** Le filament : un fil avec un plus à un bout et un moins à l'autre. La théorie des cordes
+connaît cet objet, c'est une corde ouverte. Et la ligne électrique y a une place exacte : ce n'est plus l'espace qui
+est une ligne, c'est la corde.
+
+**Le prix.** Relue ainsi, la CD n'a plus aucun nombre à elle. En dix dimensions, c'est un cas parmi d'autres de la
+théorie des cordes, où tout se choisit. En quatre dimensions, c'est la corde qui tient les quarks ensemble : de la
+physique connue, avec une tension mesurée par d'autres.
+
+**Ce que le travail a produit de solide.** Une méthode, quatorze résultats négatifs que chacun peut refaire, et un
+écart chiffré entre deux mesures de la force du fil qui tient les quarks. Cet écart n'est pas de la CD.
+
+**Pas de découverte.** La CD d'aujourd'hui est une façon de lire la théorie des cordes avec des mots de ligne
+électrique. Ce n'est pas une théorie qui prédit quelque chose de neuf.
+
+---
+
+## 1. L'image d'origine, énoncé par énoncé
+
+Colonne de gauche : ce que le manuscrit V2.10 et les énoncés de l'auteur affirmaient. À droite : ce qu'on sait
+maintenant. E1 à E12 renvoient à l'erratum (`v2.11/ERRATUM.md`), R1 à R141 au registre (`matter/redraw/BASE.md`).
+
+| Énoncé d'origine | Ce qu'on sait maintenant | Statut | Où |
+|---|---|---|---|
+| Le vide est un réseau de lignes accordées, au pas ℓ₁ = 809 fm | Un réseau quantifié donne au photon sa dispersion : échelle 0,85 MeV, pour une borne mesurée de 7·10¹¹ GeV. Facteur 10¹⁵ ; il faudrait un pas sous 10⁻²⁷ m. ℓ₁ reste la longueur de Compton de l'électron | Exclu | E8, R123 |
+| La gravité est la réfraction d'un champ d'impédance, dans le repère du milieu | Pour une masse en mouvement, α₁ = −8 sans paramètre libre, contre \|α₁\| < 4·10⁻⁵ mesuré sur les pulsars : facteur 2·10⁵. C'est un résultat classique de 1972. Seule issue, la relativité générale, qui rend le repère inobservable | Exclu | E6, R124 |
+| Objets sombres sans horizon, effondrements gelés, masse critique 1,29·10⁶ M☉ | Avec l'hydrostatique de la relativité générale : masse critique 3,9·10⁵ M☉, compacité maximale stable 0,31. Aucun objet sombre ; les trois premiers tests de réfutation du manuscrit perdent leur base | Retiré | E7, R125 |
+| L'électron est une boucle de 386 fm | Son facteur de forme mesuré vaut 1 ; un moment de Bohr porté par une boucle exige un rayon que la diffusion exclut. L'électron électromagnétique est celui de Dirac | Retiré | E2, R100 à R103 |
+| La charge vient du sens d'enroulement, la masse de l'inductance | L'énergie inductive de la boucle vaut 0,43 % de la masse de l'électron. Charge et masse sont des entrées | Retiré | E1 |
+| Le coefficient 1/3 du pôle dérive la charge e/3 | Le coefficient de réflexion est dérivé ; son identification à la charge est posée | Reclassé | E4 |
+| Le spin ½ sortira de la trame | Sur la trame cubique et sur tout réseau d'impulsions, un spineur va à 1/3 quand le photon va à 1/2 : rapport 2/3, pour 1 mesuré à 10⁻¹¹ près. Le seul réseau qui porte les deux à la même vitesse demande un nœud hors des axiomes | Exclu | E9, R105 à R112 |
+| Au-dessus de 1 eV le photon est un soliton sans dispersion | Retiré sous l'axiome d'amplitudes | Retiré | E8 |
+| L'énergie native du vide ne gravite pas (postulat A8) | Le point zéro d'un réseau au pas ℓ₁ vaut 1,7·10³² fois l'énergie sombre : le postulat devient obligatoire. C'est le problème de la constante cosmologique sous un autre nom | Non résolu | E10, R123 |
+| L'impédance du proton se dérivera | Bloqué en principe : 27 cordes atteignent au plus 10,5 fois l'impédance de l'électron, pour 22,7 requis | Bloqué | E3 |
+| L'énergie monte l'impédance et piège des quanta : ce sont les particules | Le mécanisme existe et donne la loi de masse du sac. Mais la borne de laboratoire de 2026 exclut l'électron d'un facteur 6·10⁴ et renvoie les hadrons à l'échelle du sac, sans lien avec ℓ₁ | Vrai ailleurs que dans le vide | R119, R122 |
+| Trois brins portant −1/3, 0, +1/3 donnent les charges observées | Exact, une fois les règles posées : c'est un compte, pas une dynamique | Tient, posé | R1 à R16 |
+| Les masses des leptons suivent (n/3)^2π | Approximation à 1 %, exclue comme loi. La forme exacte est celle de Koide, avec une phase posée | Coïncidence | R73, R76 |
+| La tension forte vaut 430 MeV, tirée de 9 et de 2π | Retirée comme prédiction. Elle tombe entre les deux mesures, 424 ± 2,5 MeV pour les spectres et 455 ± 8 MeV pour le réseau, et n'est compatible avec aucune | Retiré | R117, R134, R139 |
+| La part forte de l'écart neutron-proton vaut 2,47 MeV | Le réseau donne 2,52 ± 0,29 MeV. Accord sur deux entiers posés, en tension avec d'autres déterminations ; pas un signal | Tient, sans portée | R117, R118 |
+| Les accords à 1 ou 3 % sont des signaux | Non. La base offre 224 expressions simples par décade : toute grandeur mesurée y trouve un accord au pour-cent, et aucun ne survit au compte des essais | Sans signification | R126 |
+| Le filament a un élément, de forme D/r = 2 cosh π | L'identité géométrique est vraie. Mais un maillon de taille finie fixe un repère : cinq maillons par fermi donnent 5 % d'écart entre deux niveaux qui doivent coïncider, et les tests d'isotropie en exigent plus de 10¹⁴ par nucléon. Il n'y a pas d'élément | Exclu comme constituant | R131, R132 |
+
+## 2. La CD aujourd'hui
+
+Ce qui suit est la somme des décisions de l'auteur du 22 novembre et des choix faits par délégation. Le détail est dans
+`matter/rebuild/TDC.md`.
+
+- **L'objet.** Le filament dipolaire est une corde relativiste : action de Nambu-Goto de tension σ, charges +q et −q
+  aux deux bouts, quantifiée. Vue de l'extérieur, c'est un dipôle.
+- **La ligne.** Chaque coordonnée de la corde obéit à l'équation d'onde d'une ligne de transmission. Une ligne
+  d'impédance Z et de quantum de charge q est une coordonnée repliée de rayon R²/α′ = h/(q²Z), soit 1/(2α) = 68,5 pour
+  le vide adapté. Échanger L et C, c'est la dualité T ; le point où rien ne change est Z = 25,8 kΩ (R127).
+- **Le filament en chaîne.** Une chaîne de maillons liés par des ressorts est la corde, exactement, quand les
+  maillons sont infiniment fins (R131, R132).
+- **Dix dimensions, pour l'étude.** Supercorde de type IIA sur un espace de Calabi-Yau, avec des D6-branes. Le spin ½
+  y est acquis, au prix de la supersymétrie. Le nombre de générations est un entier qu'on choisit, les masses ne sont
+  pas calculables, et rien n'est prédit aux énergies accessibles (R128 à R130).
+- **Quatre dimensions, pour tout calcul confronté aux mesures.** La corde effective : la description établie du tube
+  de flux entre un quark et un antiquark, valable de 0,33 fm jusqu'à la rupture vers 1,25 fm. Sa tension est celle du
+  réseau (R133, R134).
+- **Nombres propres à la CD : aucun.** Toutes les longueurs de la CD relue sont la longueur de corde, 0,183 fm avec la
+  tension de la base (R127). Selon le critère écrit le 22 novembre, un dictionnaire qui ne produit aucun énoncé
+  testable distinct est une lecture, pas une théorie : c'est l'état actuel.
+- **Abandonné.** Le réseau au pas ℓ₁, le repère du substrat et la gravité scalaire, les objets sombres, l'électron
+  étendu, la formule de la tension.
+
+## 3. Les idées de départ, et où elles sont vraies
+
+| Idée de l'auteur | Où elle est vraie | Où elle ne l'est pas |
+|---|---|---|
+| Le vide est une ligne adaptée | En théorie des cordes : la ligne est la corde elle-même (R127) | Dans l'espace : le réseau est exclu (R123) |
+| L'énergie monte l'impédance | Dans une ligne non linéaire, où elle fabrique des solitons mesurés depuis 1973 ; en cordes, c'est l'électrodynamique de Born-Infeld | Dans le vide réel : la première borne de laboratoire, en 2026, repousse l'échelle où l'impédance changerait au-delà de 10³ fois la densité d'énergie de la base (R119) |
+| 10 = 3 + 3 + 3 + 1 | Trois tores, puis un espace de Calabi-Yau où deux groupes cachés sont entrelacés (R128 à R130) | Avec des sphères ou des groupes infinis (R129) |
+| Un quantum par circuit | C'est la corde de Nambu-Goto au spin ½ (R120) | |
+| Le filament est une chaîne de dipôles | Ce sont les « bits de corde » de 1977 (R131) | Avec des maillons de taille finie (R131) |
+| Un front qui change l'impédance arrête une onde | Sur une ligne électrique simulée : c'est un horizon, et la loi de Hawking en sort (R140). Le même effet est mesuré dans l'eau et dans des atomes froids | Cela ne dit rien du vide. Dans le calcul le front est imposé de l'extérieur : il n'est pas montré que le courant le crée (R140, R141) |
+| Tout à partir d'un filament | C'est le programme de la théorie des cordes | |
+
+## 4. Ce que le travail a produit
+
+- **Une méthode.** Un énoncé, un script autonome qui dit PASS ou FAIL, un verdict, une ligne au registre ; le critère
+  d'arrêt écrit avant le calcul ; le compte des essais fait avant de croire un nombre.
+- **Quatorze résultats négatifs reproductibles** : `v2.11/negative_results/DS_negative_results.pdf`.
+- **Trois acquis techniques.** La règle « un quantum par circuit » est la corde de Nambu-Goto (R120). L'auto-piégeage
+  saturable donne la loi de masse du sac (R122). Toute gravité scalaire diagonale dans un repère a α₁ = −4(γ + 1)
+  (R124).
+- **Le dictionnaire entre la CD et la théorie des cordes** : `matter/rebuild/TDC.md`, §3.
+- **Sur la corde des hadrons, sans rien de la CD.** L'ajustement publié de neuf familles de hadrons est refait à
+  l'identique ; avec les masses de 2026 la tension des spectres vaut 423,7 ± 2,5 MeV (R136, R137). Le potentiel publié
+  du réseau, ajusté avec la forme d'une corde, donne 455 ± 8 MeV : 31 MeV d'écart, soit 3,65 écarts types, et 2,97 avec
+  le budget d'erreur le plus prudent (R139). La seule piste publiée pour cet écart, la détente du fil par création de
+  paires, ne le réduit pas (R138). Le niveau le plus bas du fil décroche entre 1,1 et 1,3 fm (R139).
+- **Sur une ligne électrique.** La loi de Hawking est retrouvée en simulation ; un banc montrerait les deux ondes
+  produites, mais ne lirait leur proportion qu'à 15 % près avec des pièces triées à 1 % (R140, R141). Ce n'est pas une
+  découverte. L'auteur a mis ce chemin de côté le 27 novembre.
+
+## 5. Ce qui reste ouvert
+
+| Question | De qui elle relève | État |
+|---|---|---|
+| Pourquoi les deux tensions du fil diffèrent de 31 MeV | De la physique des hadrons, pas de la CD | Écart chiffré (R139). La note courte prévue par la feuille de route est une décision de l'auteur |
+| Ce qui porte le moment magnétique du nucléon dans l'image des brins | Du secteur matière de la CD | Ouvert, sans piste (R115) |
+| La part forte de l'écart neutron-proton | Du réseau | La prochaine valeur au point physique tranche (R117, R118) |
+| Refaire à la main ce qui est revendiqué | De l'auteur, règle 1 de la feuille de route | Liste dans `TDC.md`, §14 |
+| Faire lire la note des résultats négatifs par deux physiciens | De l'auteur | Prévu par la feuille de route ; rien n'est consigné au dossier |
+| Le banc d'essai de la ligne électrique | De l'auteur | Mis de côté ; peut être rouvert |
+
+## 6. Ce que cette mise à jour ne fait pas
+
+- Elle ne crée pas de nouvelle version du manuscrit et ne dépose rien. L'édition de référence reste V2.11, non déposée ;
+  le dépôt Zenodo reste V2.10.
+- Elle ne touche pas au titre du site, « The vacuum is a matched line », qui annonce l'image d'origine. Le changer
+  est une décision de l'auteur.
+- Elle n'ajoute aucune hypothèse.
+
+## 7. Contrôle
+
+R142, `matter/rebuild/ds_update_2026_12.py` : les nombres cités ici sont recalculés ou relus du dossier ; les énoncés
+R1 à R141 sont présents au registre ; les documents cités existent. Le 13 décembre, les 95 scripts du dossier qui
+tournent sans bibliothèque externe ont été relancés : tous finissent sans échec. Les 41 autres demandent une
+bibliothèque de calcul absente de la session de travail et n'ont pas été relancés ce jour-là.

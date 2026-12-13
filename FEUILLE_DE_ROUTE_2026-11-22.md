@@ -15,6 +15,9 @@ d'arrêt écrit d'avance. Il est rédigé par le collaborateur IA du projet ; le
 > Ce qui reste ouvert est exactement les chemins A et B ci-dessous. L'auteur a ensuite pris dix dimensions (R128) : la
 > CD devient la supercorde de type IIA sur trois tores avec des D6-branes sécantes, c'est-à-dire le chapitre 21 de
 > Zwiebach. Ce chapitre devient la cible du chemin A ; les nombres y sont choisis, pas dérivés.
+>
+> **13 décembre 2026.** Ce que la CD est devenue après ces étapes est rassemblé en une page, à la demande de l'auteur :
+> `MISE_A_JOUR_CD_2026-12-13.md` (R142).
 
 ---
 

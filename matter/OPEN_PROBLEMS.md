@@ -1,5 +1,13 @@
 # Matter-sector work list
 
+> **Status, 13 December 2026.** This list is the state of 19 September 2026 and is kept as a record. Since then the
+> V2.11 erratum (21 November 2026, `../v2.11/ERRATUM.md`) has changed the ground under most entries: entry 1 is blocked
+> in principle (E3); in entry 2 the charge remains an input (E1, E4); entry 4 is closed negatively for the weave and
+> for every pulse network of its type (E9, R105–R112); entry 5 concerns the electron loop, withdrawn as an extended
+> object (E2); entry 6 concerns ℓ₁ as a lattice spacing, excluded by fifteen orders of magnitude (E8). Entries 3, 7
+> and 8 have not been re-examined. The project changed direction on 22 November 2026; what the framework says today
+> is restated in [`../MISE_A_JOUR_CD_2026-12-13.md`](../MISE_A_JOUR_CD_2026-12-13.md) (in French).
+
 Drawn from the Open Problems inventory of the V2.10 manuscript, restricted to the
 matter sector. Each entry gives the manuscript's status, what would close it, and
 the constraint it must not violate.

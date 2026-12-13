@@ -98,6 +98,12 @@
 - 27 novembre, décision de l'auteur : le chemin C est mis de côté (« ok on met ca de cote »).
   Ce n'est pas une découverte : loi de Hawking, analogie proposée en 2005, effet déjà mesuré
   dans l'eau et dans un gaz d'atomes froids ; R140 et R141 restent au dossier
+- 13 décembre, demande de l'auteur : une mise à jour de la CD en fonction de ce qui a été
+  appris. R142, bilan : la page `MISE_A_JOUR_CD_2026-12-13.md` redit en un seul endroit ce
+  que le modèle est devenu (image d'origine fermée par trois mesures ; relue comme corde,
+  aucun nombre propre ; aucune découverte), sans énoncé nouveau ; 95 scripts sans dépendance
+  externe relancés, tous sans échec ; `matter/OPEN_PROBLEMS.md` et `contribute.html`,
+  restés à l'état du 19 septembre, reçoivent une note d'état datée
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

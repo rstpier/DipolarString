@@ -425,6 +425,9 @@ sur une ligne de transmission. Le calcul C1 est R140 (`ds_analogue_line.py`, 7/7
 (`ds_analogue_bench.py`, 5/5), qui rectifie les pertes annoncées par R140. Leur état est tenu dans la feuille de
 route, §6. Le même jour, l'auteur a mis ce chemin de côté : « ok on met ca de cote ».
 
+Le 13 décembre, à la demande de l'auteur, l'état de la CD après ces étapes est rassemblé en une page :
+`../../MISE_A_JOUR_CD_2026-12-13.md` (R142, `ds_update_2026_12.py`). Elle n'ajoute aucun énoncé.
+
 *Références.* Vérifiées par recherche (titre, revue) : L. E. Ibáñez, F. Marchesano et R. Rabadán, JHEP 11 (2001) 002,
 hep-th/0105155 ; J. G. Lee et al., Phys. Rev. Lett. 124, 101101 (2020) ; CMS, arXiv:1911.03947, paru dans JHEP
 en 2020 (la valeur de la borne sur les résonances de cordes, 7,9 TeV de mémoire, n'a pas pu être confirmée).

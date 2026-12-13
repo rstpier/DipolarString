@@ -3861,3 +3861,41 @@ support et sans physique nouvelle, et R141 dit qu'un banc ordinaire la lirait ma
 d'impédance est imposée de l'extérieur : il n'est pas montré que le courant la crée de lui-même, ce qui était l'image
 de départ de l'auteur (R122). Sa décision : « ok on met ca de cote ». R140 et R141 restent au dossier ; rien n'est
 acheté ni monté ; le banc n'est pas chiffré. Le chemin C peut être rouvert par l'auteur.
+
+**Demande de l'auteur (13 décembre 2026) : une mise à jour de la CD.** Ses mots : « Peux tu faire une mise a jour de la
+CD en fonction des nouveau savoir ? » Lecture retenue, révocable : une page qui redit ce que la CD affirme aujourd'hui,
+après l'erratum du 21 novembre, le changement de direction du 22 novembre et les calculs R127 à R141 ; et la remise à
+niveau des documents du dépôt restés à l'état de septembre. Raison : le savoir nouveau est au dossier, mais éparpillé
+dans une chaîne de décisions ; aucun document ne disait en un seul endroit ce que le modèle est devenu. Ce que la
+demande ne dit pas, et qui n'est donc pas fait : une nouvelle version du manuscrit, un dépôt, un changement du titre du
+site, une hypothèse nouvelle.
+
+**R142 — Bilan : la CD au 13 décembre 2026.** Page `MISE_A_JOUR_CD_2026-12-13.md`, à la racine. Script
+`matter/rebuild/ds_update_2026_12.py`, 4/4, et 5/5 avec l'option `--relance`. Le bilan n'ajoute aucun énoncé : il
+rassemble ce que le dossier a établi et vérifie que les nombres cités sont ceux du dossier.
+*A. Ce qui ferme l'image d'origine*, le vide comme réseau de lignes accordées. La maille : échelle de dispersion
+√12 ℏc/ℓ₁ = 0,845 MeV contre une borne mesurée de 7,3·10¹¹ GeV, facteur 8,7·10¹⁴ ; il faudrait un pas sous 10⁻²⁷ m
+(E8, R123). Le repère : α₁ = −8 contre |α₁| < 4·10⁻⁵, facteur 2·10⁵ (E6, R124). Les objets sombres : masse critique
+multipliée par 0,30, compacité maximale stable 0,31, sous 2/3 (E7, R125). Le spin : 1/3 contre 1/2, rapport 2/3, pour
+1 mesuré à 10⁻¹¹ près (E9, R105 à R112). Le point zéro : 1,7·10³² fois l'énergie sombre (E10, R123).
+*B. La relecture en cordes.* Tension de la base √σ = 430,3 MeV, pente 0,8595 GeV⁻², longueur de corde 0,183 fm égale à
+ℓ₁(9)/(π√2), part statique 763 MeV : aucun nombre nouveau (R127). Premier niveau sans masse à 26 dimensions, à 10 avec
+des fermions (R132). La ligne du vide comme coordonnée de corde : rayon 1/(2α) = 68,5, avec α = Z₀/(2R_K) (R127 E).
+Cinq maillons par fermi : 4,9 % d'écart (R131).
+*C. La corde des hadrons.* Spectres 423,7 ± 2,5 MeV (R137), réseau ajusté avec la forme d'une corde 454,8 ± 8,1 MeV
+(R139), base 430,3 MeV. Écart de 31,1 MeV : 3,67 écarts types avec ces valeurs arrondies, pour 3,65 en R139, et 2,98
+avec l'enveloppe des familles, pour 2,97. La base est à 3,0 écarts types sous le réseau et à 2,6 au-dessus des spectres.
+*D. Le dossier.* Les énoncés R1 à R141 sont présents au registre, R94 sous la forme R94a ; 118 scripts dans `redraw`,
+19 dans `rebuild` avec celui-ci ; les onze documents cités par la page existent.
+*E. Relance du 13 décembre.* Sur 136 scripts, 95 tournent sans bibliothèque externe : relancés en 99 secondes, **95 sur
+95 finissent sans échec.** Les 41 autres demandent numpy ou scipy, absents de la session de travail : 39 directement,
+et deux, `exchange_sign.py` et `half_wave_quantum.py`, parce qu'ils lancent un script de la première phase qui en a
+besoin ; ils n'ont pas été relancés ce jour-là.
+**Verdict : IDENTITÉ, au sens d'un bilan. La page ne cite que des nombres du dossier. L'image d'origine est fermée par
+trois mesures ; relue comme corde, la CD ne garde aucun nombre propre et reste, selon le critère écrit le 22 novembre,
+une lecture et non une théorie ; l'écart de 31 MeV entre deux tensions du fil des hadrons est un résultat du dossier
+qui ne doit rien à la CD. Aucune découverte.** Documents remis à niveau le même jour : `matter/OPEN_PROBLEMS.md` et
+`contribute.html`, restés à l'état du 19 septembre, reçoivent une note d'état datée ; leur contenu est gardé comme
+archive. Limites : la relance ne couvre que 95 scripts sur 136 ; la section C reprend des valeurs arrondies ; le bilan
+ne relit aucune mesure à la source. Restent à l'auteur : le titre du site, qui annonce encore l'image d'origine, une
+éventuelle nouvelle version du manuscrit, et la note courte sur l'écart de 31 MeV.

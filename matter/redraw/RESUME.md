@@ -1,7 +1,7 @@
-# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R141)
+# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R142)
 
 Tout ce qui suit est calculé par des scripts (`matter/scripts/`, `matter/redraw/`), chacun avec
-des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R141).
+des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R142).
 Verdicts : **dérivé** (sort des règles de la base sans nombre réglé), **conditionnel** (dépend
 d'une lecture non tranchée), **coïncidence** (nombre juste, sans mécanisme), **exclu**.
 
@@ -369,7 +369,15 @@ vérifier la loi à 10 % demande 195 cellules appariées à 1 % et des bobines p
 Décision de l'auteur (27 novembre 2026) : « ok on met ca de cote ». Ce n'est pas une découverte : la loi est de
 Hawking, l'analogie sur une ligne date de 2005, et le même effet a déjà été mesuré sur un écoulement d'eau et dans un
 gaz d'atomes froids. Le chemin C est mis de côté ; R140 et R141 restent au dossier.
-L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet.
+Demande de l'auteur (13 décembre 2026) : une mise à jour de la CD en fonction de ce qui a été appris. R142 : bilan. La
+page `MISE_A_JOUR_CD_2026-12-13.md`, à la racine, redit en un seul endroit ce que le modèle est devenu. L'image
+d'origine, le vide comme réseau de lignes accordées, est fermée par trois mesures : la maille (10¹⁵), le repère (2·10⁵),
+l'électron ponctuel. Relue comme corde, la CD ne garde aucun nombre propre : en dix dimensions un cas de la théorie des
+cordes, en quatre la corde effective des hadrons avec la tension du réseau ; une lecture, pas une théorie. Le travail
+laisse une méthode, quatorze résultats négatifs et un écart de 31 MeV entre deux tensions du fil des hadrons, qui ne
+doit rien à la CD. Les 95 scripts qui tournent sans bibliothèque externe ont été relancés : tous passent ; 41 demandent
+numpy ou scipy. Aucun énoncé nouveau, aucune découverte.
+L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet ; R142 est un bilan.
 
 Passe de cohérence (R71–R75) : cinq points examinés, trois fermés, un devenu une décision, un ouvert.
 
@@ -475,11 +483,11 @@ Ce qui reste vraiment :
 
 ## 7. Fichiers
 
-- `matter/redraw/BASE.md` : les énoncés R1–R141 et leurs conséquences calculées, avec trois bilans
+- `matter/redraw/BASE.md` : les énoncés R1–R142 et leurs conséquences calculées, avec trois bilans
   (R20, R31, R49) et la passe de cohérence R71–R75.
 - `matter/redraw/*.py` : 118 scripts (tous PASS, sauf `ring_form_factor.py`, 4/5 : l'échec du critère de R100 est le résultat), un par étape ; `matter/scripts/` : la phase
   précédente (holonomie, Faddeev, impédance du proton, topologie) ; `matter/rebuild/` : la reconstruction de
-  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R141, dix-huit scripts).
+  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R142, dix-neuf scripts).
 - `matter/OPEN_PROBLEMS.md`, `matter/CONSTRAINTS.md` : l'état des problèmes ouverts et des
   contraintes.
 - `matter/redraw/HADRONS.md` : le secteur hadronique consolidé (R109) : entrées, règles, chaîne,

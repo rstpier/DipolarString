@@ -11,6 +11,9 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision de l'auteur, 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `ds_update_2026_12.py` — R142 : bilan du 13 décembre 2026. Recalcule les nombres cités par la page
+  `MISE_A_JOUR_CD_2026-12-13.md` (maille, repère, tension de la base, dimensions, écart des deux tensions), vérifie que
+  R1 à R141 sont au registre, et, avec `--relance`, relance tous les scripts qui tournent sans bibliothèque externe.
 - `ds_analogue_bench.py` — R141 : le banc fini du chemin C, simulé. 195 cellules, sonde continue, front commandé
   cellule par cellule, lecture en un point. Rectifie R140 : son « Q = 100 » vaut Qb = 277 à la fréquence des raies, et
   il faut 146 cellules, pas 75. Le seuil de pertes écrit d'avance demande Qb = 126 ; la loi se lit à 10 % sur un banc
