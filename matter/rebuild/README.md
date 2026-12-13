@@ -11,6 +11,9 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision de l'auteur, 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `veille_13dec2026.py` — R143 : revue des publications du 21 novembre au 13 décembre 2026, par 53 recherches datées
+  dans les résumés d'arXiv. Aucun critère ne bouge ; un troisième témoin pour l'écart des deux tensions, la température
+  de Hagedorn de la thermodynamique des hadrons (323 ± 3 MeV, soit √σ = 467 ± 4 MeV), du côté du réseau.
 - `ds_update_2026_12.py` — R142 : bilan du 13 décembre 2026. Recalcule les nombres cités par la page
   `MISE_A_JOUR_CD_2026-12-13.md` (maille, repère, tension de la base, dimensions, écart des deux tensions), vérifie que
   R1 à R141 sont au registre, et, avec `--relance`, relance tous les scripts qui tournent sans bibliothèque externe.

@@ -222,6 +222,13 @@ quantiques.
 **À qui parler.** Les auteurs des revues citées, avec le script de B1 et une question. Un premier dépôt sur arXiv
 demande le parrainage d'un chercheur du domaine : il s'obtient quand quelqu'un a lu et reproduit le calcul, pas avant.
 
+**État après R143 (13 décembre 2026, revue des publications).** Aucune nouvelle valeur du réseau ni des spectres
+depuis le 21 novembre. Un troisième témoin pour B3 : la température de Hagedorn tirée de la thermodynamique des
+hadrons sur le réseau, 323 ± 3 MeV (arXiv:2601.22902 ; arXiv:2603.28668, version du 10 décembre), donne par la relation
+de la corde à quatre dimensions √σ = 467 ± 4 MeV. Deux calculs sur réseau, de deux grandeurs différentes, sont du même
+côté (455 ± 8 et 467 ± 4 MeV), les masses mesurées de l'autre (424 ± 2,5 MeV). La question B3 devient : pourquoi les
+spectres demandent-ils une tension plus basse que ces deux calculs ? La note courte reste une décision de l'auteur.
+
 ---
 
 ## 6. Chemin C — la gravité analogue sur ligne de transmission

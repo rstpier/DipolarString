@@ -428,6 +428,14 @@ route, §6. Le même jour, l'auteur a mis ce chemin de côté : « ok on met ca 
 Le 13 décembre, à la demande de l'auteur, l'état de la CD après ces étapes est rassemblé en une page :
 `../../MISE_A_JOUR_CD_2026-12-13.md` (R142, `ds_update_2026_12.py`). Elle n'ajoute aucun énoncé.
 
+**État de B3 après la veille du 13 décembre (R143, `veille_13dec2026.py`, 5/5).** Aucune nouvelle valeur du réseau ni
+des spectres. Un troisième témoin : la température de Hagedorn tirée de la thermodynamique des hadrons sur le réseau,
+323 ± 3 MeV (arXiv:2601.22902 ; arXiv:2603.28668, version du 10 décembre 2026), soit √σ = 467 ± 4 MeV par la relation
+de la corde à quatre dimensions, T_H = √(3σ/2π). Les mêmes auteurs notent que la pente de Regge 0,88 GeV⁻² donne
+295 MeV. Deux calculs sur réseau, de deux grandeurs différentes, sont donc du même côté (455 ± 8 et 467 ± 4 MeV), et
+les masses mesurées de l'autre (424 ± 2,5 MeV) : l'écart n'est pas propre au potentiel statique. Réserves : l'erreur
+de 3 MeV est celle d'un ajustement ; la relation est celle d'une corde libre. La CD n'y apporte toujours aucun nombre.
+
 *Références.* Vérifiées par recherche (titre, revue) : L. E. Ibáñez, F. Marchesano et R. Rabadán, JHEP 11 (2001) 002,
 hep-th/0105155 ; J. G. Lee et al., Phys. Rev. Lett. 124, 101101 (2020) ; CMS, arXiv:1911.03947, paru dans JHEP
 en 2020 (la valeur de la borne sur les résonances de cordes, 7,9 TeV de mémoire, n'a pas pu être confirmée).
@@ -455,5 +463,6 @@ M. Lüscher et P. Weisz, JHEP 07 (2002) 049 ; R. Sommer, Nucl. Phys. B 411, 839 
 71, 114513 (2005) ; masses des états autres que ρ/a, N et Δ.
 *Pour le §13, vérifiées par recherche le 22 novembre :* J. Bulava et al., Phys. Lett. B 854 (2024) 138754,
 arXiv:2403.00754 ; A. M. Badalian et B. L. G. Bakker, arXiv:1901.10280 ; J. Sonnenschein et D. Weissman, JHEP 06 (2018)
-148, arXiv:1801.00798 ; FLAG Review 2021, arXiv:2111.09849. *Lus à la source le 22 novembre (R136) :* arXiv:1402.5603,
+148, arXiv:1801.00798 ; FLAG Review 2021, arXiv:2111.09849. *Pour R143, lus à la source le 13 décembre :* arXiv:2603.28668v2 en entier ; résumés de arXiv:2601.22902,
+arXiv:2612.14072, arXiv:2611.37914, arXiv:2612.15661, arXiv:2612.07430, arXiv:2611.34836. *Lus à la source le 22 novembre (R136) :* arXiv:1402.5603,
 arXiv:2403.00754, arXiv:1901.10280. *Pour R138 :* arXiv:1901.10280, éq. 51 à 54, relues à la source. *Pour R139 :* arXiv:2403.00754, éq. 6 et table 4, relues à la source ; de mémoire, à vérifier : J. F. Arvis, Phys. Lett. B 127, 106 (1983).

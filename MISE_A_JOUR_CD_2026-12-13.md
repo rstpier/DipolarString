@@ -1,34 +1,47 @@
 # La CD, mise à jour du 13 décembre 2026
 
 **Pour R. St-Pierre.** Demande de l'auteur, le 13 décembre 2026 : « Peux tu faire une mise a jour de la CD en fonction
-des nouveau savoir ? » Cette page redit ce que la CD affirme aujourd'hui, après l'erratum du 21 novembre, le changement
-de direction du 22 novembre et les calculs R127 à R141. Elle n'ajoute aucun énoncé : elle rassemble ce que le dossier a
-établi, avec le numéro du calcul à chaque ligne. Elle est rédigée par le collaborateur IA du projet ; les choix sont
-ceux de l'auteur. Contrôle : R142, `matter/rebuild/ds_update_2026_12.py`.
+des nouveau savoir ? » Cette page redit ce que la CD affirme aujourd'hui. Elle reprend deux sortes de
+savoirs nouveaux : ce que le dossier a appris depuis l'erratum du 21 novembre, c'est-à-dire le changement de direction
+du 22 novembre et les calculs R127 à R141 ; et ce que d'autres ont publié depuis la dernière revue, celle du
+21 novembre. Elle n'ajoute aucun énoncé au modèle : elle rassemble, avec le numéro du calcul à chaque ligne. Elle est
+rédigée par le collaborateur IA du projet ; les choix sont ceux de l'auteur. Contrôle : R142,
+`matter/rebuild/ds_update_2026_12.py`, et R143, `matter/rebuild/veille_13dec2026.py`.
 
 ## En clair
 
-**Ce que la CD disait.** Le vide est un tissu de petites lignes électriques accordées. La lumière, la gravité et les
-particules en sortent.
+État au 13 décembre 2026. Savoirs repris : ceux du dossier, de l'erratum à R141, et les publications parues du
+21 novembre au 13 décembre.
+
+**Ce que la CD d'origine disait.** Le vide est un réseau, comme un tissu, de petites lignes électriques adaptées. La
+lumière, la gravité et les particules en sortent.
 
 **Ce qu'on a appris.** Trois mesures ferment cette image.
 
 - Un tissu a une maille. La lumière de très haute énergie la sentirait et changerait de vitesse. On ne voit rien : la
   maille devrait être un million de milliards de fois plus fine que prévu.
 - Un tissu a un repère où il est au repos. La gravité autour d'une masse qui bouge le trahirait. Les pulsars ne
-  montrent rien, à deux cent mille fois près.
+  montrent rien : l'effet prévu est deux cent mille fois plus grand que ce que leurs mesures permettent.
 - L'électron ne peut pas être un anneau étendu. Les mesures le voient comme un point.
 
 **Ce qui reste de l'idée.** Le filament : un fil avec un plus à un bout et un moins à l'autre. La théorie des cordes
-connaît cet objet, c'est une corde ouverte. Et la ligne électrique y a une place exacte : ce n'est plus l'espace qui
-est une ligne, c'est la corde.
+connaît cet objet, c'est une corde ouverte. Et la ligne électrique s'y retrouve : une vibration court le long de la
+corde comme un signal le long d'une ligne. La ligne, ce n'est plus l'espace, c'est la corde.
 
-**Le prix.** Relue ainsi, la CD n'a plus aucun nombre à elle. En dix dimensions, c'est un cas parmi d'autres de la
-théorie des cordes, où tout se choisit. En quatre dimensions, c'est la corde qui tient les quarks ensemble : de la
-physique connue, avec une tension mesurée par d'autres.
+**Le prix.** Relue ainsi, la CD ne prédit plus aucun chiffre à elle. En dix dimensions, c'est un cas parmi d'autres
+de la théorie des cordes, où les nombres se choisissent au lieu de se calculer. En quatre dimensions, c'est la corde
+qui tient les quarks ensemble : de la physique connue, avec une tension mesurée par d'autres. Le 430 MeV que la CD
+donnait pour cette tension est retiré depuis le 22 novembre.
 
-**Ce que le travail a produit de solide.** Une méthode, quatorze résultats négatifs que chacun peut refaire, et un
-écart chiffré entre deux mesures de la force du fil qui tient les quarks. Cet écart n'est pas de la CD.
+**Ce que le travail a produit de solide.** Une méthode, où le critère d'arrêt s'écrit avant le calcul, et quatorze
+résultats négatifs que chacun peut refaire. Et un écart à faire vérifier, 31 MeV sur la tension de cette corde : 424
+d'après les masses mesurées des particules, 455 d'après un calcul sur ordinateur. La CD n'y est pour rien : aucun de
+ses nombres n'entre dans ce calcul.
+
+**Ce que les autres ont publié depuis le 21 novembre.** Rien qui change un verdict du dossier. Un article révisé le
+10 décembre apporte un troisième témoin à cet écart : un autre calcul sur ordinateur, celui de la matière de quarks
+chauffée, donne une tension de 467. Deux calculs différents tombent donc du même côté, loin des 424 tirés des masses
+mesurées.
 
 **Pas de découverte.** La CD d'aujourd'hui est une façon de lire la théorie des cordes avec des mots de ligne
 électrique. Ce n'est pas une théorie qui prédit quelque chose de neuf.
@@ -114,28 +127,46 @@ Ce qui suit est la somme des décisions de l'auteur du 22 novembre et des choix 
   produites, mais ne lirait leur proportion qu'à 15 % près avec des pièces triées à 1 % (R140, R141). Ce n'est pas une
   découverte. L'auteur a mis ce chemin de côté le 27 novembre.
 
-## 5. Ce qui reste ouvert
+## 5. Ce que d'autres ont publié depuis le 21 novembre
+
+Revue du 13 décembre (R143) : 53 recherches datées dans les résumés d'arXiv, du 21 novembre au 13 décembre 2026. Les
+revues précédentes sont R118 (1er novembre) et R119 (21 novembre).
+
+| Critère du dossier | Ce qui est sorti | Effet |
+|---|---|---|
+| La tension du fil des hadrons | Aucune nouvelle valeur du réseau, aucun nouvel ajustement des spectres. Un troisième témoin : la température de Hagedorn tirée de la thermodynamique des hadrons, 323 ± 3 MeV (arXiv:2601.22902, repris et étendu par arXiv:2603.28668, version du 10 décembre). Avec la relation de la corde à quatre dimensions, c'est √σ = 467 ± 4 MeV | Du côté du réseau (455 ± 8), à plus de huit écarts types des spectres (424 ± 2,5). L'écart de 31 MeV n'est donc pas propre au potentiel statique. Réserves : ce témoin vient lui aussi d'un calcul sur réseau, d'une autre grandeur ; son erreur est celle d'un ajustement, pas celle du modèle |
+| La non-linéarité du vide, l'invariance de Lorentz | Rien | Les bornes de R119 tiennent |
+| Sursauts de trous noirs, échos, tests de la relativité générale | Aucune recherche nouvelle, aucun nouveau catalogue | Inchangé ; ces tests étaient déjà retirés par l'erratum |
+| Les points rouges du télescope Webb | Nouvelle spectroscopie de A2744-QSO1 (arXiv:2611.37914) : masse de 10^6,7 à 10^7,3 masses solaires, en accord avec sa masse dynamique | L'objet reste au-dessus de la coupure du manuscrit ; test déjà retiré |
+| Le rayon du proton | PRad mesure directement les photons rayonnés, en accord avec le calcul (arXiv:2612.14072) ; pas de nouvelle valeur du rayon | Inchangé |
+| L'écart neutron-proton, α, la masse du tau, le neutrino | Rien ; une réanalyse des données de KATRIN (arXiv:2612.15661) | Inchangé |
+| Un horizon sur une ligne électrique | Aucune mesure | Le constat de R140 tient |
+
+Limite : la revue porte sur arXiv seulement, par expressions exactes dans les résumés.
+
+## 6. Ce qui reste ouvert
 
 | Question | De qui elle relève | État |
 |---|---|---|
-| Pourquoi les deux tensions du fil diffèrent de 31 MeV | De la physique des hadrons, pas de la CD | Écart chiffré (R139). La note courte prévue par la feuille de route est une décision de l'auteur |
+| Pourquoi les deux tensions du fil diffèrent de 31 MeV | De la physique des hadrons, pas de la CD | Écart chiffré (R139), avec un troisième témoin du côté du réseau (R143). La note courte prévue par la feuille de route est une décision de l'auteur |
 | Ce qui porte le moment magnétique du nucléon dans l'image des brins | Du secteur matière de la CD | Ouvert, sans piste (R115) |
 | La part forte de l'écart neutron-proton | Du réseau | La prochaine valeur au point physique tranche (R117, R118) |
 | Refaire à la main ce qui est revendiqué | De l'auteur, règle 1 de la feuille de route | Liste dans `TDC.md`, §14 |
 | Faire lire la note des résultats négatifs par deux physiciens | De l'auteur | Prévu par la feuille de route ; rien n'est consigné au dossier |
 | Le banc d'essai de la ligne électrique | De l'auteur | Mis de côté ; peut être rouvert |
 
-## 6. Ce que cette mise à jour ne fait pas
+## 7. Ce que cette mise à jour ne fait pas
 
-- Elle ne crée pas de nouvelle version du manuscrit et ne dépose rien. L'édition de référence reste V2.11, non déposée ;
+- Elle ne crée pas de nouvelle version du manuscrit V2.11 et ne dépose rien. L'édition de référence reste V2.11, non déposée ;
   le dépôt Zenodo reste V2.10.
 - Elle ne touche pas au titre du site, « The vacuum is a matched line », qui annonce l'image d'origine. Le changer
   est une décision de l'auteur.
 - Elle n'ajoute aucune hypothèse.
 
-## 7. Contrôle
+## 8. Contrôle
 
 R142, `matter/rebuild/ds_update_2026_12.py` : les nombres cités ici sont recalculés ou relus du dossier ; les énoncés
-R1 à R141 sont présents au registre ; les documents cités existent. Le 13 décembre, les 95 scripts du dossier qui
+R1 à R141 sont présents au registre ; les documents cités existent. R143, `matter/rebuild/veille_13dec2026.py` : la
+revue des publications, avec la liste des 53 recherches et la conversion de la température de Hagedorn en tension. Le 13 décembre, les 95 scripts du dossier qui
 tournent sans bibliothèque externe ont été relancés : tous finissent sans échec. Les 41 autres demandent une
 bibliothèque de calcul absente de la session de travail et n'ont pas été relancés ce jour-là.

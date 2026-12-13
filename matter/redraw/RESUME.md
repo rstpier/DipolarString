@@ -1,7 +1,7 @@
-# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R142)
+# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R143)
 
 Tout ce qui suit est calculé par des scripts (`matter/scripts/`, `matter/redraw/`), chacun avec
-des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R142).
+des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R143).
 Verdicts : **dérivé** (sort des règles de la base sans nombre réglé), **conditionnel** (dépend
 d'une lecture non tranchée), **coïncidence** (nombre juste, sans mécanisme), **exclu**.
 
@@ -377,7 +377,17 @@ cordes, en quatre la corde effective des hadrons avec la tension du réseau ; un
 laisse une méthode, quatorze résultats négatifs et un écart de 31 MeV entre deux tensions du fil des hadrons, qui ne
 doit rien à la CD. Les 95 scripts qui tournent sans bibliothèque externe ont été relancés : tous passent ; 41 demandent
 numpy ou scipy. Aucun énoncé nouveau, aucune découverte.
-L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet ; R142 est un bilan.
+R143 : seconde moitié de la mise à jour, la revue de ce que d'autres ont publié du 21 novembre au 13 décembre, par 53
+recherches datées dans les résumés d'arXiv. Aucun critère du dossier ne bouge : rien sur la non-linéarité du vide,
+Lorentz, les sursauts de trous noirs, les échos, α, la masse du tau ou l'écart neutron-proton ; PRad mesure les photons
+rayonnés sans nouvelle valeur du rayon du proton ; le point rouge A2744-QSO1 reste au-dessus de la coupure du
+manuscrit ; aucune mesure d'un horizon sur une ligne électrique. Un élément nouveau pour la question B3 : la
+température de Hagedorn tirée de la thermodynamique des hadrons sur le réseau, 323 ± 3 MeV (arXiv:2601.22902 et
+arXiv:2603.28668, version du 10 décembre), donne par la relation de la corde à quatre dimensions √σ = 467 ± 4 MeV. Deux
+calculs sur réseau, de deux grandeurs différentes, donnent donc 455 ± 8 et 467 ± 4 MeV, et les masses mesurées
+424 ± 2,5 MeV : l'écart n'est pas propre au potentiel statique. Aucun nombre de la CD n'y entre.
+L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet ; R142 est un bilan et
+R143 une revue de publications.
 
 Passe de cohérence (R71–R75) : cinq points examinés, trois fermés, un devenu une décision, un ouvert.
 
@@ -483,11 +493,11 @@ Ce qui reste vraiment :
 
 ## 7. Fichiers
 
-- `matter/redraw/BASE.md` : les énoncés R1–R142 et leurs conséquences calculées, avec trois bilans
+- `matter/redraw/BASE.md` : les énoncés R1–R143 et leurs conséquences calculées, avec trois bilans
   (R20, R31, R49) et la passe de cohérence R71–R75.
 - `matter/redraw/*.py` : 118 scripts (tous PASS, sauf `ring_form_factor.py`, 4/5 : l'échec du critère de R100 est le résultat), un par étape ; `matter/scripts/` : la phase
   précédente (holonomie, Faddeev, impédance du proton, topologie) ; `matter/rebuild/` : la reconstruction de
-  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R142, dix-neuf scripts).
+  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R143, vingt scripts).
 - `matter/OPEN_PROBLEMS.md`, `matter/CONSTRAINTS.md` : l'état des problèmes ouverts et des
   contraintes.
 - `matter/redraw/HADRONS.md` : le secteur hadronique consolidé (R109) : entrées, règles, chaîne,

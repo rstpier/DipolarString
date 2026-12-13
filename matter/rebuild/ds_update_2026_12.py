@@ -134,8 +134,8 @@ def main():
     absents = [c for c in cites if not os.path.exists(os.path.join(ROOT, c))]
     print(f"    BASE.md : R1 a R141, manquants : {manquants or 'aucun'}. Scripts : {n_red} dans redraw, {n_reb} dans rebuild, {len(lst)} en tout.")
     print(f"    Documents cites par la mise a jour : {len(cites)}, absents : {absents or 'aucun'}.\n")
-    check("D. dossier : R1 a R141 presents dans BASE.md ; 118 scripts dans redraw et 19 dans rebuild avec celui-ci ; les onze documents cites existent",
-          not manquants and n_red == 118 and n_reb == 19 and not absents, f"{len(present & set(range(1, 142)))} enonces ; {len(lst)} scripts ; {len(cites) - len(absents)} documents")
+    check("D. dossier : R1 a R141 presents dans BASE.md ; au moins 118 scripts dans redraw et 19 dans rebuild, leur nombre le 13 decembre avec celui-ci ; les onze documents cites existent",
+          not manquants and n_red >= 118 and n_reb >= 19 and not absents, f"{len(present & set(range(1, 142)))} enonces ; {len(lst)} scripts ; {len(cites) - len(absents)} documents")
 
     # E
     me = os.path.abspath(__file__)

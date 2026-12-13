@@ -21,7 +21,8 @@ releases.
 > **Where the framework stands (13 December 2026).** One page, in French, restates what the framework says today,
 > after the erratum, the change of direction and the computations that followed:
 > [`MISE_A_JOUR_CD_2026-12-13.md`](MISE_A_JOUR_CD_2026-12-13.md). It adds no statement. The original picture is closed
-> by three measurements; re-read as a string, the framework keeps no number of its own; no discovery.
+> by three measurements; re-read as a string, the framework keeps no number of its own; no discovery. A literature
+> watch of the same day (R143) moves none of the criteria.
 >
 > **22/11/2026 — Dipolar Strings changes direction.** The original programme — the vacuum as a network of
 > impedance-matched transmission lines — is closed by the V2.11 erratum. From this date the project turns to string
@@ -54,7 +55,9 @@ releases.
 > R140 and finds that the law would be read at the 10 % level only with selected parts. This is not a discovery, and
 > the author set this path aside the same day. On 13 December, at the author's request, the state of the framework was
 > consolidated in one page and the scripts of the record that need no external library were re-run, all without
-> failure (R142). No new claim is made. See
+> failure (R142). A literature watch over 21 November – 13 December (R143) moves none of the criteria and adds a third
+> witness to that gap: the Hagedorn temperature from lattice hadron thermodynamics, 323 ± 3 MeV, corresponds to
+> 467 ± 4 MeV through the four-dimensional string relation, on the lattice side. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---

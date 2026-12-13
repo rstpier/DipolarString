@@ -3899,3 +3899,49 @@ qui ne doit rien à la CD. Aucune découverte.** Documents remis à niveau le m�
 archive. Limites : la relance ne couvre que 95 scripts sur 136 ; la section C reprend des valeurs arrondies ; le bilan
 ne relit aucune mesure à la source. Restent à l'auteur : le titre du site, qui annonce encore l'image d'origine, une
 éventuelle nouvelle version du manuscrit, et la note courte sur l'écart de 31 MeV.
+
+**Complément à la lecture de la demande du 13 décembre.** Les deux mises à jour que l'auteur avait demandées avant
+celle-ci étaient des revues de publications : « Mise a jour de projet CD avec lactualité récente svp » (1er novembre,
+R118) et « Svp faire une revue de publication pertinentes et mettre le site a jour » (21 novembre, R119). « Nouveaux
+savoirs » peut donc couvrir aussi ce que d'autres ont publié. La mise à jour est complétée par cette seconde moitié.
+
+**R143 — Veille du 13 décembre 2026 : ce qui est sorti depuis R119.** Script `matter/rebuild/veille_13dec2026.py`,
+5/5. *Méthode.* Recherche datée dans les résumés d'arXiv, archives de physique, textes soumis ou révisés du
+21 novembre au 13 décembre 2026 : 53 requêtes, 172 résultats, doublons compris. Les titres sont tous lus ; les résumés
+des articles qui touchent un critère sont lus à la source ; un article est lu en entier.
+*A. La tension du fil des hadrons.* Aucune nouvelle valeur du réseau au point physique, aucun nouvel ajustement des
+trajectoires. **Un élément nouveau pour la question B3 : la thermodynamique des hadrons.** Dans le modèle de corde à
+quatre dimensions, la température de Hagedorn, celle où le nombre d'états de la corde explose, est liée à la tension :
+T_H = √(3σ/2π), soit 0,691 √σ ; la formule générale redonne la valeur connue à 26 dimensions. Marczenko et Redlich
+(arXiv:2601.22902, Phys. Rev. C 114, 025205, 2026) tirent T_H = 323 ± 3 MeV d'un ajustement des fluctuations du nombre
+baryonique calculées sur le réseau. Marczenko, McLerran et Redlich (arXiv:2603.28668, version 2 du 10 décembre 2026,
+lue en entier) étendent le résultat aux hadrons charmés et beaux, et écrivent que la pente de Regge 0,88 GeV⁻² des
+ajustements de trajectoires, celle de l'article que R136 a refait, donne 295 MeV et décrit moins bien ces données.
+Traduit en tension : **√σ = 467,4 ± 4,3 MeV pour la thermodynamique**, 425 MeV pour la pente de Regge. Les tensions du
+dossier, traduites en température : spectres (R137) 292,8 ± 1,7 MeV, à 8,7 écarts types de 323 ± 3 ; base 297,3 MeV, à
+8,6 ; réseau dans le modèle de l'article de 2024, 307,5 ± 4,8 MeV, à 2,7 ; réseau avec la forme d'une corde (R139),
+314,3 ± 5,6 MeV, à 1,4. **Le troisième témoin tombe du côté du réseau.** Réserves : il vient lui aussi d'un calcul sur
+réseau, d'une autre grandeur que le potentiel statique, et non d'une mesure ; son erreur est celle d'un ajustement, pas
+celle du modèle ; la relation est celle d'une corde libre.
+*B. Les critères qui ne bougent pas.* Non-linéarité du vide : rien. Lorentz : aucune nouvelle borne. Sursauts de trous
+noirs primordiaux, échos, tests de la relativité générale : aucune recherche nouvelle, aucun nouveau catalogue ; deux
+articles de théorie sur les échos (arXiv:2611.41157, arXiv:2612.13853). Écart neutron-proton : aucune nouvelle valeur
+du réseau. α, masse du tau : rien. Neutrino : une réanalyse des données de KATRIN (arXiv:2612.15661), compatible avec
+la limite publiée.
+*C. Deux mesures nouvelles, sans effet sur un critère.* La collaboration PRad publie la première mesure directe des
+photons rayonnés dans la diffusion électron-électron, en accord avec le calcul (arXiv:2612.14072, 8 décembre) : c'est
+la correction dont dépend sa mesure du rayon du proton, sans nouvelle valeur du rayon. Le point rouge A2744-QSO1 reçoit
+une spectroscopie profonde (arXiv:2611.37914, 27 novembre) : masse de 10^6,7 à 10^7,3 masses solaires par les raies, en
+accord avec sa masse dynamique de 10^(7,7 ± 0,3) ; l'objet reste au-dessus de la coupure du manuscrit, 10^6,11, et de
+celle d'après l'erratum, 10^5,59. Ce test était déjà retiré (E7).
+*D. Le chemin C.* Aucun résultat pour un horizon sur une ligne électrique ; deux expériences à varicaps portent sur des
+surfaces modulées dans le temps, sans horizon (arXiv:2612.05867, arXiv:2611.38686) ; une proposition dans un guide
+d'ondes diélectrique accéléré (arXiv:2612.04499). Le constat de R140 tient.
+**Verdict : aucun critère du dossier ne bouge. L'écart entre les deux tensions du fil des hadrons a un troisième
+témoin : deux calculs sur réseau, de deux grandeurs différentes, donnent 455 ± 8 et 467 ± 4 MeV, et les masses mesurées
+424 ± 2,5 MeV. L'écart n'est donc pas propre au potentiel statique.** Ce que cela change pour la question B3 : elle
+n'est plus « le réseau lit-il mal la tension dans sa fenêtre ? » mais « pourquoi les spectres demandent-ils une tension
+plus basse que deux calculs indépendants ? ». Aucun nombre de la CD n'y entre. À lire pour l'étude des cordes : une
+borne générale qui rend les trajectoires de Regge au plus linéaires en masse (arXiv:2612.07430). Limites : arXiv
+seulement, par expressions exactes dans les résumés ; une annonce hors d'arXiv échappe à la veille ; les 323 ± 3 MeV
+sont repris d'un article, sans que son ajustement soit refait.
