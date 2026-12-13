@@ -60,7 +60,8 @@ releases.
 > 467 ± 4 MeV through the four-dimensional string relation, on the lattice side. The same day the author proposed
 > reading the ten dimensions as the position, velocity and acceleration of a point on three axes plus time (R144): the
 > count is exact for the kinematics of a point and for the symmetries of spacetime, but it is not the ten of the
-> string. No new claim is made. See
+> string. With orientation in the place of acceleration (R145) it is the Poincaré group, whose two invariants are mass
+> and spin: the structure of four-dimensional spacetime, not ten dimensions. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---

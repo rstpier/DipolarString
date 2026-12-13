@@ -454,6 +454,25 @@ l'accélération. Audit : `ds_kinematic_ten.py`, 4/4.
 **Verdict.** Le compte de l'auteur est un vrai nombre de la physique à quatre dimensions. Ce n'est pas celui de la
 corde, dont les dix dimensions sont dix directions indépendantes.
 
+## 16. L'orientation à la place de l'accélération (décision du 13 décembre, R145)
+
+L'auteur, devant le §15 : « ok prend l'orientation à la place de l'accélération ». Un temps, trois de position, trois
+de vitesse, trois d'orientation : ce sont les dix paramètres du groupe de Poincaré. Audit : `ds_poincare_ten.py`, 4/4.
+
+| Question | Réponse calculée | Statut |
+|---|---|---|
+| Quel est l'objet ? | Le groupe des symétries de l'espace-temps : dix générateurs, algèbre fermée | Identité |
+| Que contient-il ? | Deux invariants, 10 − 8 = 2 : la masse et le spin, la définition d'une particule | Identité, classique |
+| Les trois trios sont-ils séparés ? | Non : deux changements de vitesse à angle droit font une rotation ; facteur un demi de Thomas, 10 949 MHz calculé pour 10 969 mesuré dans l'hydrogène | Mesuré |
+| L'orientation est-elle une direction libre ? | Oui pour un corps étendu (chaleur des gaz : 3R/2, 5R/2, 3R) ; pour un point elle devient le spin, deux tours pour revenir au départ | Mesuré |
+| Une corde peut-elle s'y propager exactement ? | Non : aucune mesure invariante des distances à quatre dimensions, rang 6 sur 10 ; à trois dimensions il en existe une | Exclu |
+| Et en forçant six directions d'espace ? | L'espace des vitesses est creux, celui des orientations en bosse ; un creux d'espace demande un flux imaginaire | Exclu |
+| Y a-t-il un compte voisin qui marche ? | 3 + 3 + 4 = 10, bilan 15 : le bloc creux contient le temps, quatre directions sont repliées, il reste deux dimensions d'espace | Connu, non viable (§8) |
+| Que reste-t-il à mesurer ? | Rien de neuf : la gravitation écrite sur ce groupe redonne la relativité générale, plus un effet du spin trop faible | Acquis |
+
+**Verdict.** Avec l'orientation, le compte de l'auteur est la structure exacte de l'espace-temps à quatre dimensions,
+pas dix dimensions : six des dix sont des façons de regarder, pas des endroits où aller.
+
 *Références.* Vérifiées par recherche (titre, revue) : L. E. Ibáñez, F. Marchesano et R. Rabadán, JHEP 11 (2001) 002,
 hep-th/0105155 ; J. G. Lee et al., Phys. Rev. Lett. 124, 101101 (2020) ; CMS, arXiv:1911.03947, paru dans JHEP
 en 2020 (la valeur de la borne sur les résonances de cordes, 7,9 TeV de mémoire, n'a pas pu être confirmée).
@@ -481,6 +500,10 @@ M. Lüscher et P. Weisz, JHEP 07 (2002) 049 ; R. Sommer, Nucl. Phys. B 411, 839 
 71, 114513 (2005) ; masses des états autres que ρ/a, N et Δ.
 *Pour le §13, vérifiées par recherche le 22 novembre :* J. Bulava et al., Phys. Lett. B 854 (2024) 138754,
 arXiv:2403.00754 ; A. M. Badalian et B. L. G. Bakker, arXiv:1901.10280 ; J. Sonnenschein et D. Weissman, JHEP 06 (2018)
-148, arXiv:1801.00798 ; FLAG Review 2021, arXiv:2111.09849. *Pour R143, lus à la source le 13 décembre :* arXiv:2603.28668v2 en entier ; résumés de arXiv:2601.22902,
+148, arXiv:1801.00798 ; FLAG Review 2021, arXiv:2111.09849. *Pour R144 et R145, de mémoire, à vérifier :* M. Ostrogradski, Mém. Acad. St-Pétersbourg 6, 385 (1850) ;
+E. Wigner, Ann. Math. 40, 149 (1939) ; L. H. Thomas, Nature 117, 514 (1926) ; H. Rauch et al., Phys. Lett. A 54, 425
+(1975) ; S. A. Werner et al., Phys. Rev. Lett. 35, 1053 (1975) ; T. W. B. Kibble, J. Math. Phys. 2, 212 (1961) ;
+E. Witten, Nucl. Phys. B 311, 46 (1988), pour le groupe à trois dimensions ; J. Maldacena et H. Ooguri, J. Math. Phys.
+42, 2929 (2001), pour le compte 3 + 3 + 4. *Pour R143, lus à la source le 13 décembre :* arXiv:2603.28668v2 en entier ; résumés de arXiv:2601.22902,
 arXiv:2612.14072, arXiv:2611.37914, arXiv:2612.15661, arXiv:2612.07430, arXiv:2611.34836. *Lus à la source le 22 novembre (R136) :* arXiv:1402.5603,
 arXiv:2403.00754, arXiv:1901.10280. *Pour R138 :* arXiv:1901.10280, éq. 51 à 54, relues à la source. *Pour R139 :* arXiv:2403.00754, éq. 6 et table 4, relues à la source ; de mémoire, à vérifier : J. F. Arvis, Phys. Lett. B 127, 106 (1983).

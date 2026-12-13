@@ -116,6 +116,12 @@
   la place de l'accélération) ; ce n'est pas le dix de la corde : la chaleur des solides
   compte position et vitesse, pas l'accélération (3R et non 4,5R), une accélération libre
   n'a pas d'énergie bornée, et la corde demande dix directions indépendantes
+- 13 décembre, décision de l'auteur : « ok prend l'orientation à la place de
+  l'accélération ». R145 : temps, position, vitesse, orientation, c'est le groupe de
+  Poincaré ; ses deux invariants sont la masse et le spin ; les trios sont soudés (rotation
+  de Thomas, 10 949 MHz calculé pour 10 969 mesuré) ; ce n'est pas le dix de la corde (pas
+  de mesure invariante des distances, trois directions de genre temps ou un flux
+  imaginaire) ; rien de neuf à mesurer
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

@@ -1,7 +1,7 @@
-# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R144)
+# Travaux « matière » — résumé (au 19 septembre 2026, à jour de R145)
 
 Tout ce qui suit est calculé par des scripts (`matter/scripts/`, `matter/redraw/`), chacun avec
-des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R144).
+des vérifications PASS/FAIL ; le détail étape par étape est dans `BASE.md` (R1 à R145).
 Verdicts : **dérivé** (sort des règles de la base sans nombre réglé), **conditionnel** (dépend
 d'une lecture non tranchée), **coïncidence** (nombre juste, sans mécanisme), **exclu**.
 
@@ -394,8 +394,18 @@ d'un axe font un seul degré de liberté, l'accélération se déduit des deux p
 mesure (3R = 24,9 J/(mol·K), et non 4,5R = 37,4) ; une accélération libre donne une énergie sans fond (Ostrogradski) ;
 la corde demande dix directions indépendantes et interchangeables (45 transformations contre 10) et, avec quatre
 coordonnées seulement, garde son incohérence de R127. C'est le pendant mécanique de l'énoncé du 21 novembre (R121).
+Décision de l'auteur (13 décembre 2026) : « ok prend l'orientation à la place de l'accélération ». R145 : temps,
+position, vitesse et orientation sont les dix paramètres du groupe de Poincaré, le groupe des symétries de
+l'espace-temps. Ses deux invariants sont la masse et le spin : c'est la définition d'une particule élémentaire. Les
+trois trios sont soudés : deux changements de vitesse à angle droit font une rotation (facteur un demi de Thomas,
+mesuré dans la structure fine de l'hydrogène, 10 949 MHz calculé pour 10 969 mesuré) ; l'orientation est une direction
+libre pour un corps étendu (chaleur des gaz : 3R/2, 5R/2, 3R) et devient le spin pour un point (deux tours pour revenir
+au départ). Ce n'est pas le dix de la corde : ce groupe n'a pas de mesure invariante des distances à quatre dimensions
+(rang 6 sur 10), sa partie vitesse et orientation a trois directions de genre temps ou demande un flux imaginaire, et
+le compte voisin qui marche en cordes, 3 + 3 + 4, ne laisse que deux dimensions d'espace visibles. Rien de neuf à
+mesurer : ce que le choix contient de vrai est déjà la physique à quatre dimensions.
 L'article (`matter/paper/`) est consolidé jusqu'à R139 ; R140 et R141 sont hors de son sujet ; R142 est un bilan,
-R143 une revue de publications, R144 l'examen d'un énoncé sur les dix dimensions.
+R143 une revue de publications, R144 et R145 l'examen de deux énoncés sur les dix dimensions.
 
 Passe de cohérence (R71–R75) : cinq points examinés, trois fermés, un devenu une décision, un ouvert.
 
@@ -501,11 +511,11 @@ Ce qui reste vraiment :
 
 ## 7. Fichiers
 
-- `matter/redraw/BASE.md` : les énoncés R1–R144 et leurs conséquences calculées, avec trois bilans
+- `matter/redraw/BASE.md` : les énoncés R1–R145 et leurs conséquences calculées, avec trois bilans
   (R20, R31, R49) et la passe de cohérence R71–R75.
 - `matter/redraw/*.py` : 118 scripts (tous PASS, sauf `ring_form_factor.py`, 4/5 : l'échec du critère de R100 est le résultat), un par étape ; `matter/scripts/` : la phase
   précédente (holonomie, Faddeev, impédance du proton, topologie) ; `matter/rebuild/` : la reconstruction de
-  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R144, vingt et un scripts).
+  l'objet (cahier des charges `SPEC.md`, programmes `A3.md` et `TDC.md` ; R122, R124, R125, R127 à R145, vingt-deux scripts).
 - `matter/OPEN_PROBLEMS.md`, `matter/CONSTRAINTS.md` : l'état des problèmes ouverts et des
   contraintes.
 - `matter/redraw/HADRONS.md` : le secteur hadronique consolidé (R109) : entrées, règles, chaîne,

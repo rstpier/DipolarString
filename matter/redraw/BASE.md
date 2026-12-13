@@ -3998,3 +3998,54 @@ font un seul degré de liberté, l'accélération se déduit des deux par la for
 (3R et non 4,5R), et la corde demande dix directions indépendantes et interchangeables là où il y en a quatre.**
 Limites : les chaleurs molaires sont citées de mémoire, à vérifier à la source ; l'argument de la chaleur vaut pour la
 matière ordinaire et illustre le compte des grandeurs libres, il ne dit rien d'une échelle où la corde se verrait.
+
+**Décision de l'auteur (13 décembre 2026) : l'orientation à la place de l'accélération.** Devant R144, qui notait que
+le même compte 1 + 3 + 3 + 3 existe pour les symétries de l'espace-temps avec l'orientation en quatrième trio, l'auteur
+décide : « ok prend l'orientation à la place de l'accélération ». Les dix dimensions deviennent : un temps, trois de
+position, trois de vitesse, trois d'orientation.
+
+**R145 — Temps, position, vitesse, orientation : le groupe de Poincaré comme dix dimensions.** Script
+`matter/rebuild/ds_poincare_ten.py`, 4/4.
+*A. L'objet.* Ce sont les dix paramètres du groupe de Poincaré, le groupe des symétries de l'espace et du temps :
+décaler l'instant, décaler la position, changer de vitesse, tourner. Son algèbre, construite en matrices, se referme
+sur ses dix générateurs. Deux nombres restent inchangés par toutes ces opérations, 10 − 8 = 2 : **la masse et le spin.
+Une particule élémentaire est exactement cela** (Wigner, 1939). Les huit dimensions restantes sont l'espace des états
+d'une particule qui tourne : position et impulsion, six, et la direction du spin, deux. Dix grandeurs conservées leur
+répondent : l'énergie, l'impulsion, le moment cinétique, le mouvement du centre de masse.
+*B. Les trois trios ne sont pas trois blocs séparés.* Deux changements de vitesse à angle droit, de 0,6 c chacun,
+donnent un changement de vitesse et une rotation de 12,68 degrés (sinus 0,219512, conforme à la formule à 10⁻¹² près).
+À petite vitesse l'angle vaut un demi de v₁v₂/c² : c'est le facteur de Thomas (1926), et il se mesure. Dans l'hydrogène
+il divise par deux l'écart de structure fine : 10 949 MHz calculé, pour 10 969 MHz mesuré ; sans lui, 21 899. **Se
+déplacer dans l'espace des vitesses fait tourner dans celui des orientations.**
+*C. L'orientation est une direction libre pour un corps étendu, pas pour un point.* Chaleur molaire à volume constant :
+argon, un atome seul, 12,48 J/(mol·K) pour 3R/2 = 12,47 ; azote, deux atomes en ligne, 20,81 pour 5R/2 = 20,79 ; vapeur
+d'eau, trois atomes en triangle, 25,27 pour 3R = 24,94. Chaque angle d'orientation reçoit sa part d'énergie, ce que
+l'accélération de R144 ne faisait pas. Pour une particule sans étendue, l'orientation devient le spin : un tour complet
+multiplie un spin un demi par −1, il faut deux tours pour revenir au départ, ce qui a été mesuré sur des neutrons en
+1975.
+*D. Ce n'est pas le dix de la corde.* (1) Une corde se propage exactement sur un groupe quand ce groupe a une mesure
+des distances que toutes ses opérations respectent. Pour le groupe de Poincaré à quatre dimensions le calcul donne deux
+formes possibles, de rang 6 au plus sur 10 : elles ne mesurent rien le long des quatre translations. À trois
+dimensions d'espace-temps il y en a une de rang 6 sur 6 : là, cela marche, pas ici. (2) Sur la partie vitesse et
+orientation, la mesure naturelle compte les trois vitesses avec un signe et les trois angles avec l'autre : si les
+vitesses sont de l'espace, les angles sont du temps, trois temps de plus refermés sur eux-mêmes. (3) Si l'on force six
+directions d'espace, l'espace des vitesses est courbé en creux et celui des orientations en bosse ; la corde tient une
+courbure par un flux, et un creux fait d'espace seul demande un flux imaginaire, alors qu'une bosse, ou un creux qui
+contient le temps, se tient avec un flux réel. (4) Le compte voisin qui marche en cordes, 3 + 3 + 4 = 10, a le bon
+bilan, 15, mais son bloc creux contient le temps et quatre directions plates y sont repliées : il ne reste que deux
+dimensions d'espace visibles, courbes, comme en R129. (5) La corde demande 45 opérations qui mélangent ses dix
+directions ; ici il y en a dix, pour dix directions de trois natures.
+*E. Où ce choix est vrai.* C'est le groupe des symétries de l'espace-temps ; c'est ce qui définit une particule par sa
+masse et son spin ; deux faits mesurés en sortent, la rotation de Thomas et les deux tours du spin un demi ; et comme
+espace à dix dimensions c'est l'espace-temps ordinaire muni en chaque point de tous ses repères, sur lequel la
+gravitation s'écrit (Cartan, 1922 ; Kibble et Sciama, 1961) : on y retrouve la relativité générale, plus un effet du
+spin trop faible pour être mesuré.
+**Verdict : IDENTITÉ. Avec l'orientation, le compte de l'auteur est le groupe de Poincaré, le socle de la physique des
+particules à quatre dimensions. EXCLU comme les dix dimensions de la corde : pas de mesure invariante des distances,
+trois directions de genre temps ou un flux imaginaire. Rien de neuf à mesurer : six des dix dimensions sont des façons
+de regarder l'espace-temps, pas des endroits où aller, et ce que le choix contient de vrai, la masse, le spin, la
+rotation de Thomas, les deux tours, est déjà acquis.** Ce que le calcul apprend à l'auteur : son intuition du compte
+1 + 3 + 3 + 3 retombe sur la structure exacte de l'espace-temps à quatre dimensions, pas sur dix dimensions. Limites :
+chaleurs molaires, écart de structure fine et expérience des neutrons cités de mémoire, à vérifier à la source ;
+l'argument (3) vaut au premier ordre des équations de la corde, avec un flux de la sorte la plus simple ; les
+références de la gravitation écrite sur ce groupe sont citées de mémoire.
