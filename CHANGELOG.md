@@ -122,6 +122,11 @@
   de Thomas, 10 949 MHz calculé pour 10 969 mesuré) ; ce n'est pas le dix de la corde (pas
   de mesure invariante des distances, trois directions de genre temps ou un flux
   imaginaire) ; rien de neuf à mesurer
+- 17 décembre, énoncé de l'auteur : l'élément de base est un grain, et quand ce grain file il
+  devient une corde. R146 : un grain seul s'aplatit (un proton du LHC est 7 247 fois plus
+  large qu'épais) et n'a aucune note ; des grains en file font la corde, exactement à la
+  limite de la vitesse de la lumière : c'est la chaîne de maillons de R131, avec des grains
+  sans taille ; déjà au dossier, aucun nombre nouveau
 
 ## V2.11 (21 novembre 2026) — édition erratum, paquet gelé le 22 novembre
 

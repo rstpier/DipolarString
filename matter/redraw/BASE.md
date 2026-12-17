@@ -4049,3 +4049,45 @@ rotation de Thomas, les deux tours, est déjà acquis.** Ce que le calcul appren
 chaleurs molaires, écart de structure fine et expérience des neutrons cités de mémoire, à vérifier à la source ;
 l'argument (3) vaut au premier ordre des équations de la corde, avec un flux de la sorte la plus simple ; les
 références de la gravitation écrite sur ce groupe sont citées de mémoire.
+
+**Énoncé de l'auteur (17 décembre 2026) : un grain qui file devient une corde.** Devant R145, l'auteur demande : « La
+relativité a toujours eu raison non ? », puis : « Donc la relativité dis que toute géométrie matériel de dimension non
+nulle est impossible ? » Réponse donnée : non ; elle interdit un grain de taille fixe dans le vide lui-même, parce
+qu'un grain a un repère où il est au repos, et un solide parfaitement rigide ; un objet posé dans le vide peut avoir
+une taille, comme le proton, et la longueur de la corde est l'amplitude de ses vibrations, pas la taille d'une pièce.
+Il énonce alors : « Ok mais si on dit que l'élément de base sst un grain et qu'à d ce grain fil. Il devient une
+corde. » Lecture retenue : « … et quand ce grain file, il devient une corde ». Les deux sens possibles sont calculés,
+un grain seul qui va vite et des grains mis en file.
+
+**R146 — « L'élément de base est un grain, et quand ce grain file il devient une corde ».** Script
+`matter/rebuild/ds_grain_to_string.py`, 4/4.
+*A. Un grain seul qui file.* La relativité raccourcit un objet dans le sens de son mouvement et ne touche pas à sa
+largeur : à 0,6 c la longueur est multipliée par 0,8, à 0,99 c par 0,14. Un proton du LHC, à 6,8 TeV, est large de
+1,68 fm et épais de 2,3·10⁻⁴ fm, soit 7 247 fois plus large qu'épais. **Le mouvement raccourcit toujours, il n'allonge
+jamais : un grain qui file devient une galette, pas un fil.** Ce qui s'allonge est son trajet, pas lui.
+*B. Des grains en file.* C'est la chaîne de maillons de R131. Avec M grains, deux niveaux qui doivent coïncider
+s'écartent de 1 − cos(π/2M) : 4,9 % pour 5 grains, 4,9·10⁻⁸ pour 5 000 ; l'écart tombe comme (π²/8)/M². La file de
+grains devient la corde quand les grains sont nombreux.
+*C. Ce que la vitesse y fait.* Dans la description de la corde où le temps est compté le long d'un rayon de lumière,
+chaque grain porte la même part d'élan : le nombre de grains est proportionnel à l'élan de la corde. Un proton du LHC
+en compte 14 495 fois plus qu'au repos ; avec 5 grains au repos l'écart passe de 4,9 % à 2,3·10⁻¹⁰, divisé par le carré
+de ce facteur. **À la limite de la vitesse de la lumière, la file de grains est exactement la corde : c'est le sens où
+l'énoncé est juste.** Mais la physique ne doit pas dépendre de la vitesse de celui qui regarde : l'écart au repos
+reste, et les mesures d'isotropie le veulent sous 10⁻²⁹, soit plus de 3,5·10¹⁴ grains au repos (R131). Le grain doit
+donc être infiniment fin (R132).
+*D. Ce qu'un grain seul n'a pas.* Une corde a des notes ; une file de M grains en a M − 1 par direction. Un grain seul
+n'en a aucune, à quelque vitesse que ce soit ; il en faut deux pour une première note, et c'est cette note répétée qui
+fait monter le spin le long d'une famille de mésons. Et les grains ne vivent pas dans nos trois dimensions : chacun a
+huit positions, la dernière dimension d'espace étant portée par leur nombre (R131).
+*E. Où l'énoncé est vrai.* Des grains en file font une corde, ce que l'auteur a adopté le 22 novembre (R131 ; Giles et
+Thorn, 1977). Une corde vue à la limite de la vitesse de la lumière est une file de grains sans taille, exactement.
+La théorie des cordes a une écriture où tout est fait de grains ponctuels vus à cette limite, d'où sortent cordes et
+membranes (Banks, Fischler, Shenker et Susskind, 1997) : c'est la même théorie à dix ou onze dimensions, dans un autre
+langage. Le fait mesuré le plus proche va dans l'autre sens : un proton lancé à grande vitesse se montre fait de grains
+ponctuels (Feynman, 1969 ; mesures de Stanford, 1968).
+**Verdict : EXCLU pour un grain seul, qui devient une galette et non un fil, et qui n'a aucune note. IDENTITÉ avec R131
+et R132 pour des grains en file : une corde vue à très grande vitesse est exactement une file de grains sans taille,
+d'autant plus nombreux qu'elle va vite. Déjà au dossier ; aucun nombre nouveau, rien de neuf à mesurer.** Ce que le
+calcul apprend à l'auteur : son grain et sa corde ne sont pas deux éléments rivaux, ce sont deux écritures du même
+objet, à condition que le grain n'ait pas de taille. Limites : la lecture « quand ce grain file » est une
+interprétation d'une phrase tapée avec des fautes ; l'énergie du LHC et les références de E sont citées de mémoire.

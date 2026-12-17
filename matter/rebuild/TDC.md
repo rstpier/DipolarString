@@ -473,6 +473,23 @@ de vitesse, trois d'orientation : ce sont les dix paramètres du groupe de Poinc
 **Verdict.** Avec l'orientation, le compte de l'auteur est la structure exacte de l'espace-temps à quatre dimensions,
 pas dix dimensions : six des dix sont des façons de regarder, pas des endroits où aller.
 
+## 17. Un grain qui file (énoncé du 17 décembre, R146)
+
+L'auteur : « si on dit que l'élément de base est un grain et que, quand ce grain file, il devient une corde ».
+Audit : `ds_grain_to_string.py`, 4/4. C'est le §10 et le §11 vus depuis la vitesse.
+
+| Question | Réponse calculée | Statut |
+|---|---|---|
+| Un grain seul qui file devient-il un fil ? | Non : la relativité le raccourcit dans le sens du mouvement. Un proton du LHC est 7 247 fois plus large qu'épais | Exclu |
+| A-t-il les notes d'une corde ? | Aucune : M grains en ont M − 1 par direction | Exclu |
+| Des grains en file font-ils une corde ? | Oui : c'est la chaîne du §10 ; l'écart tombe comme (π²/8)/M² | Identité, déjà au dossier |
+| Que fait la vitesse ? | Le nombre de grains est proportionnel à l'élan : 14 495 fois plus au LHC qu'au repos. À la limite de la vitesse de la lumière la file de grains est exactement la corde | Identité |
+| Peut-on garder un grain de taille finie ? | Non : au repos il en faudrait plus de 10¹⁴ ; le grain est sans taille (§11) | Exclu |
+| Existe-t-il une écriture de la théorie en grains ? | Oui : des grains ponctuels vus à cette limite, d'où sortent cordes et membranes ; même théorie, autre langage | Connu |
+
+**Verdict.** Le grain et la corde sont deux écritures du même objet, à condition que le grain n'ait pas de taille.
+Aucun nombre nouveau.
+
 *Références.* Vérifiées par recherche (titre, revue) : L. E. Ibáñez, F. Marchesano et R. Rabadán, JHEP 11 (2001) 002,
 hep-th/0105155 ; J. G. Lee et al., Phys. Rev. Lett. 124, 101101 (2020) ; CMS, arXiv:1911.03947, paru dans JHEP
 en 2020 (la valeur de la borne sur les résonances de cordes, 7,9 TeV de mémoire, n'a pas pu être confirmée).
@@ -500,7 +517,9 @@ M. Lüscher et P. Weisz, JHEP 07 (2002) 049 ; R. Sommer, Nucl. Phys. B 411, 839 
 71, 114513 (2005) ; masses des états autres que ρ/a, N et Δ.
 *Pour le §13, vérifiées par recherche le 22 novembre :* J. Bulava et al., Phys. Lett. B 854 (2024) 138754,
 arXiv:2403.00754 ; A. M. Badalian et B. L. G. Bakker, arXiv:1901.10280 ; J. Sonnenschein et D. Weissman, JHEP 06 (2018)
-148, arXiv:1801.00798 ; FLAG Review 2021, arXiv:2111.09849. *Pour R144 et R145, de mémoire, à vérifier :* M. Ostrogradski, Mém. Acad. St-Pétersbourg 6, 385 (1850) ;
+148, arXiv:1801.00798 ; FLAG Review 2021, arXiv:2111.09849. *Pour R146, de mémoire, à vérifier :* T. Banks, W. Fischler, S. Shenker et L. Susskind, Phys. Rev. D 55, 5112
+(1997) ; R. P. Feynman, Phys. Rev. Lett. 23, 1415 (1969) ; E. D. Bloom et al., Phys. Rev. Lett. 23, 930 (1969).
+*Pour R144 et R145, de mémoire, à vérifier :* M. Ostrogradski, Mém. Acad. St-Pétersbourg 6, 385 (1850) ;
 E. Wigner, Ann. Math. 40, 149 (1939) ; L. H. Thomas, Nature 117, 514 (1926) ; H. Rauch et al., Phys. Lett. A 54, 425
 (1975) ; S. A. Werner et al., Phys. Rev. Lett. 35, 1053 (1975) ; T. W. B. Kibble, J. Math. Phys. 2, 212 (1961) ;
 E. Witten, Nucl. Phys. B 311, 46 (1988), pour le groupe à trois dimensions ; J. Maldacena et H. Ooguri, J. Math. Phys.

@@ -11,6 +11,9 @@ ni le manuscrit V2.10 ni le registre `../redraw/` (qui garde la numérotation R 
   première confrontation (R123), les trois calculs à faire dans l'ordre, et le critère d'arrêt écrit d'avance.
 - `TDC.md` — la CD comme variante de la théorie des cordes (décision de l'auteur, 22 novembre 2026) : les trois sens
   de « variante », la définition retenue, le dictionnaire CD ↔ cordes, le premier audit (R127) et les critères d'arrêt.
+- `ds_grain_to_string.py` — R146 : énoncé de l'auteur du 17 décembre, un grain qui devient une corde quand il file. Un
+  grain seul s'aplatit et n'a aucune note ; des grains en file font la corde, exactement à la limite de la vitesse de
+  la lumière, et c'est la chaîne de maillons de R131 : déjà au dossier, grains sans taille, aucun nombre nouveau.
 - `ds_poincare_ten.py` — R145 : décision de l'auteur du 13 décembre, l'orientation à la place de l'accélération. Temps,
   position, vitesse, orientation : le groupe de Poincaré, dont les deux invariants sont la masse et le spin. Les trios
   sont soudés (rotation de Thomas, mesurée) ; ce n'est pas le dix de la corde (pas de mesure invariante des distances,

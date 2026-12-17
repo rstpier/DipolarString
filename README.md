@@ -61,7 +61,9 @@ releases.
 > reading the ten dimensions as the position, velocity and acceleration of a point on three axes plus time (R144): the
 > count is exact for the kinematics of a point and for the symmetries of spacetime, but it is not the ten of the
 > string. With orientation in the place of acceleration (R145) it is the Poincaré group, whose two invariants are mass
-> and spin: the structure of four-dimensional spacetime, not ten dimensions. No new claim is made. See
+> and spin: the structure of four-dimensional spacetime, not ten dimensions. On 17 December the author proposed that
+> the basic element is a grain which becomes a string when it moves fast (R146): a single grain is flattened, not
+> stretched; a row of sizeless grains is the string-bit chain already in the record. No new claim is made. See
 > [`matter/rebuild/TDC.md`](matter/rebuild/TDC.md) (in French).
 
 ---
